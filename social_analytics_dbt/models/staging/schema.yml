@@ -1,0 +1,17 @@
+version: 2
+
+models:
+  - name: stg_weather
+    columns:
+      - name: city
+        tests:
+          - not_null
+      - name: avg_temperature
+        tests:
+          - not_null
+  - name: stg_iot
+    columns:
+      - name: device_id
+        tests:
+          - not_null
+          - unique

@@ -1,0 +1,22 @@
+venv/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+
+# Flink JAR dependencies (downloaded, not committed)
+flink-jobs/lib/*.jar
+
+# dbt
+social_analytics_dbt/target/
+social_analytics_dbt/dbt_packages/
+social_analytics_dbt/logs/
+
+# Airflow
+logs/
+plugins/
+.env_airflow
+
+# BI tool local files (large binaries, optional to track)
+*.pbix
+*.twbx

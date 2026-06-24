@@ -1,0 +1,16 @@
+# Copy this to ~/.dbt/profiles.yml and fill in your Snowflake credentials.
+# This file should NOT be committed with real credentials.
+
+social_analytics_dbt:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: xy12345.us-east-1
+      user: your_snowflake_user
+      password: your_snowflake_password
+      role: ACCOUNTADMIN
+      database: social_analytics
+      warehouse: social_pipeline_wh
+      schema: staging
+      threads: 4

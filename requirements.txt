@@ -1,0 +1,8 @@
+requests
+python-dotenv
+kafka-python
+boto3
+pandas
+psycopg2-binary
+apache-flink==1.18.0
+dbt-snowflake
